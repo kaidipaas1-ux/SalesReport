@@ -1,7 +1,8 @@
 # SalesReport
 ## Skills demostrated
 ## Report Description
-Kirjeldus
+This Power BI project uses fictional sales and budget data. The dataset contains no real company data.
+The reports analyze sales by region, time period, product, and sales representative. It also compares actual sales with budget targets by time period and sales representative.
 ## Data
 ### Business Glossary
 
@@ -9,11 +10,11 @@ Kirjeldus
 | Cost | Total cost of the sales lines. |
 | Profit | Revenue minus cost. |
 | Profit% | Profit divided by revenue. |
-
+<!--
 ### Data Glossary
 
 **| Source System | Source Column | DWH Column | Column format | Coulumn format|**
-
+-->
 ### Data source
 Tables are are in  csv and xlsx format, and consist dummy data.
 
